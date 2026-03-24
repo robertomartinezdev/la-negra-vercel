@@ -17,7 +17,9 @@ const logos = [
   { src: '/logo-union-europea-white.png', alt: 'Logo Unión Europea' },
   { src: '/logo-inaem-white.png', alt: 'Logo INAEM' },
   { src: '/logo-prtr-white.png', alt: 'Logo PRTR' },
+  { src: '/logo-madrid.png', alt: 'Logo Madrid' },
 ];
+
 </script>
 
 <template>
@@ -33,7 +35,6 @@ const logos = [
         loading="lazy"
         fit="contain"
       />
-
       <p class="ivc-text">{{ $t("app.footer.ivc") }}</p>
     </div>
 
@@ -161,6 +162,7 @@ const logos = [
   display: flex;
   gap: 20px;
   align-items: center;
+  padding: 20px;
 
   span {
     color: #555;
